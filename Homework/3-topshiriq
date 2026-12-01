@@ -1,1 +1,73 @@
+#1-mashq
+#Oʻzbek summasini dollarga aylantirish.
+dollar = 12300
+ozb_sum = 6500000
+jami_summa = dollar * ozb_sum
+print('"6500000" sum', jami_summa, "$ ga teng!")
 
+#2-mashq
+# Foydalanuvchidan yoqadigan ranglarini kiritishni so'raymiz.
+rang = input("Sizga qanday ranglar yoqadi?: ")
+print("Ranglar: ", rang)
+
+#3-mashq
+#Xatoni toping!
+print("Ismingizni kiriting: " input())
+#Bu yerda SyntaxError xatolik bor.
+#Bu belgi (,) qolib ketdi.
+print("Ismingizni kiriting: ", input())
+
+#4-mashq
+#Xatoni toping!
+print("Darsmiz boshlandi!")
+ print("Hamma topshiriqlarni diqqat bilan bajaring!")
+#Bu yerda IndentationError xatolik bor.
+#Bo‘sh qator qoldirmasligingiz kerak; aks holda, bu xato hisoblanadi.
+print("Darsmiz boshlandi!")
+print("Hamma topshiriqlarni diqqat bilan bajaring!")
+
+#5-mashq
+#Xatoni toping!
+print("Assalomu alaykum! 'Python' darsiga xush kelibsiz!)
+#Bu yerda SyntaxError xatolik bor.
+#Ushbu belgi (") ikkinchi marta takrorlanmagan.
+print("Assalomu alaykum! 'Python' darsiga xush kelibsiz!)")
+
+#6-mashq
+#Xatoni toping!
+print("Sizning yoshingiz: ", input("Yoshingizni kiriting: ")
+#Bu yerda SyntaxError xatolik bor.
+#()) Ushbu belgining ikkinchi qismi yetishmayapti.
+print("Sizning yoshingiz: ", input("Yoshingizni kiriting: "))
+
+#7-mashq
+#Xatoni toping!
+"""
+Ushbu kod o'quvchidan shahar nomini so'rashi kerak.
+"""
+print("Xush kelibsiz!")
+ print(input("Qaysi shaharda yashaysiz?")
+#Bu yerda SyntaxError va IndentationError xatolik bor.
+#Bo‘sh qator qoldirmasligingiz kerak; aks holda, bu xato hisoblanadi.
+#()) Ushbu belgining ikkinchi qismi yetishmayapti.
+print("Xush kelibsiz!")
+print(input("Qaysi shaharda yashaysiz?"))
+
+#8-mashq
+#Xatoni toping!
+print("Mening sevimli kitobim "O'tkan kunlar" romani.")
+#Bu yerda SyntaxError xatolik bor.
+#(") bu belgi takrorlangan, shuning uchun Pythonda matn qayerda tugashini aniqlang.
+print("Mening sevimli kitobim 'O'tkan kunlar' romani.")
+
+#9-mashq
+#Xatoni toping!
+print("1-qadam: Tizimga kirish")
+ print(input("Parolni kiriting: "))
+print("2-qadam: Xush kelibsiz!
+#Bu yerda SyntaxError va IndentationError xatolik bor.
+#Bo‘sh qator qoldirmasligingiz kerak; aks holda, bu xato hisoblanadi.
+#()) Ushbu belgining ikkinchi qismi yetishmayapti.
+print("1-qadam: Tizimga kirish")
+print(input("Parolni kiriting: "))
+print("2-qadam: Xush kelibsiz!")
