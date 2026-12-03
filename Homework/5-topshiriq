@@ -1,1 +1,97 @@
+#1-mashq
+name = "Ali"
+age = 16
+height = 1.75
+print(type(name))
+print(type(age))
+print(type(height))
 
+#2-mashq
+ism = input("Salom ismingiz nima?: ")
+yosh = input("Yoshingiz nechada?: ")
+manzil = input("Qayerda yashaysiz?: ")
+print("Salom,", ism, "!")
+print("Siz", yosh, "yoshdasiz.")
+print("Siz", manzil, "yashaysiz.")
+
+#3-mashq
+# • student_name    ---> Oquvchi ismi.
+# • student_age     ---> Oquvchi yoshi.
+# • student_height  ---> Oquvchi boʻyi.
+# • student_grade   ---> Oquvchi darajasi.
+
+#4-mashq
+name = "Aziza"                                                                              
+2age = 17
+city = "Tashkent"
+print(Name)
+print(age)
+print(city)
+#Oʻzgaruvchining nomini har doim toʻgʻri yozish kerek.
+#Oʻzgaruvchining boshida hech qachon birinchi boʻlib son kelmaydi.
+name = "Aziza"
+age = 17
+city = "Tashkent"
+print(name)
+print(age)
+print(city)
+
+#5-mashq
+a = "25"      # str
+b = 25        # int
+c = 25.5      # float
+d = "Python"  # str
+e = 100       # int
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+print(type(e))
+
+#6-mashq
+first_name = input("Ismi: ")                                                                  
+last_name = input("Familiyasi: ")
+age = input("Yoshi: ")
+height = input("Boʻyi: ")
+color = input("Sevimli rangi: ")
+print("• Ismi            •", first_name)
+print("• Familiyasi      •", last_name)
+print("• Yoshi           •", age)
+print("• Boʻyi            •", height)
+print("• Sevimli rangi   •", color)
+
+#7-mashq
+name = "Ali"
+user-age = 18
+my_city = "Tashkent"
+2number = 50
+studentName = "Vali"
+class = "Python"
+#A.Qaysi oʻzgaruvchilar nomlari notoʻgʻri?
+#B.Nima uchun notoʻgʻri?
+#S.Notoʻgʻri oʻzgaruvchilarni toʻgʻri shaklda qayta yozing.
+#A.user-age, 2number, class.
+#B.Oʻzgaruvchilarning orasiga (-) bunaqa belgi qoymaydilar uning oʻrniga mana bu (_).
+#  Oʻzgaruvchining boshida hech qachon birinchi boʻlib son kelmaydi.
+#  (class) bular zaxira gaplar boʻlganligi uchun bularni qoʻllana olmaymiz.
+#S.Hop.
+name = "Ali"
+user_age = 18
+my_city = "Tashkent"
+number = 50
+studentName = "Vali"
+book  = "Python"
+
+#8-mashq
+a = "100"     # str
+b = 200       # int
+c = 3.14      # float
+d = "50"      # str
+e = 75.5      # float
+f = "Python"  # str
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+print(type(e))
+print(type(f))
