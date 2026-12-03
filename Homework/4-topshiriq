@@ -1,1 +1,91 @@
+#1-mashq                                                                                                                             2 olma_narxi = 8000
+olma_soni = 4
+banan_narxi = 12000
+banan_soni = 2
+jami_narxi = olma_narxi + banan_narxi
+jami_soni = olma_soni + banan_soni
+print("Jami narxi:", jami_narxi, "sum boʻladi.")                                                                                     9
 
+#2-mashq
+print("=========================")
+ism = input("Ati: ")
+yoʻnalish = input("Yoʻnalishi: ")
+tajriba = input("Tajribasi: ")
+print("=========================")
+
+#3-mashq
+num1 = 10
+num2 = 20
+total = num_1 + num2
+print(total)
+#Bu yerda NameError xatolik bor.
+#Oʻzgaruvchining nomini har doim toʻgʻri yozish kerek.
+num1 = 10
+num2 = 20
+total = num1 + num2
+print(total)
+
+#4-mashq
+daftar_narxi = 4000
+qalam_narxi = 2000
+jami_narxi = daftar_narxi + qalam_narxi
+print(jami_narxi)
+
+#5-mashq
+pitsa = input("Pitsa narxini kiriting: ")
+ichimlik = input("Ichimlik narxini kiriting: ")
+print("Pitsa narxi: ", pitsa)
+print("Ichimlik narxi: ", ichimlik)
+
+#6-mashq
+ochko1 = 120
+ochko2 = 85
+ochko3 = 95
+jami_ochko = ochko1 + ochko2 + ochko3
+farqi = ochko3 - ochko1
+print("Jami ochko: ", jami_ochko)
+print("Farq: ", farqi)
+
+#7-mashq
+student_name = "Ali"
+print(studnet_name)
+#Bu yerda NameError xatolik bor.
+#Oʻzgaruvchining nomini har doyim toʻgʻri yozish kerak.
+student_name = "Ali"
+print(student_name)
+
+#8-mashq
+2_dost = "Ali"
+print(2_dost)
+#Bu yerda SyntaxError xatolik bor.
+#Oʻzgaruvchining boshida hech qachon birinchi boʻlib son kelmaydi.
+dost = "Ali"
+print(dost)
+
+#9-mashq
+class = "Informatika"
+print(class)
+#Bu yerda SyntaxError xatolik bor.
+#(class) bular zaxira gaplar boʻlganligi uchun bularni qoʻllana olmaymiz.
+dars = "Informatika"
+print(dars)
+
+#10-mashq
+1_kitob = "Python"
+mening yoshim = 14
+fan-nomi = "Informatika"
+print(1_kitob)
+print(mening yoshim)
+print(fan-nomi)
+#Bu yerda SyntaxError xatolik bor.
+#Bu yerda SyntaxError xatolik bor.
+#Bu yerda SyntaxError xatolik bor.
+#Oʻzgaruvchining boshida hech qachon birinchi boʻlib son kelmaydi.
+#Oʻzgaruvchilarning orasiga boʻsh orin qoldirishga boʻlmaydilar uning orniga (_) mana bunaqa belgilar qoʻysa boʻladi.
+#Oʻzgaruvchilarning orasiga (-) bunaqa belgi qoymaydilar uning oʻrniga mana bu (_).
+kitob = "Python"
+mening_yoshim = 14
+fan_nomi = "Informatika"
+print(kitob)
+print(mening_yoshim)
+print(fan_nomi)
