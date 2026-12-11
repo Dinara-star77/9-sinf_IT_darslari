@@ -1,1 +1,37 @@
+1-mashq
+print('Men "IT" va "English" õrganyapman.')
 
+#2-mashq
+print("Yoshim", 14, "yoshda Sinfim", 9)
+
+#3-mashq
+print('Dadam menga "Noutbook" olib berdi.')
+
+#4-mashq
+print(125 + 75, "va", 300 - 45)
+
+#5-mashq
+print(2 ** 8, 100 % 7, "va", 100 // 7)
+
+#6-mashq
+print(13 * (2+1))
+
+#7-mashq
+oquvchilar = 200 // 13
+qolgan_olma = 200 % 13
+print("200 olmadan", oquvchilar, "oquvchilarga 13 olmadan oladi.")
+print("200 olmadan", qolgan_olma, "olma qoldi.")
+
+#8-mashq
+oy = 100 // 30
+kun = 100 % 30
+print("100 kunda", oy, "oy", kun, "kun bõladi.")
+
+#9-mashq
+oquvchi = input("Sinfta qancha oquvchi bor: ")
+print("Sinfimizda", oquvchi, "oquvchi bor.")
+
+#10-mashq
+ismi = input("Isming kim: ")
+yoshi = input("Yoshing nechida: ")
+print(ismi, yoshi, "yoshda.")
