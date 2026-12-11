@@ -1,1 +1,100 @@
+#1-mashq
+word = "programming"
+print(word[2:].upper())
 
+#2-mashq
+text = "PYTHON PROGRAMMING"
+print(text[:5].lower())
+
+#3-mashq
+text = "salem-dostim-python"
+print(text.replace("-", " ").title())
+
+#4-mashq
+text = "men python uyrengenmen"
+last_word = text[text.rfind(" ") + 1:]
+print(last_word.capitalize())
+
+#5-mashq
+name = "ali"
+print(f"SALAM, {name.upper()}! PYTHONGA XOSH KELIPSIZ!")
+
+#6-mashq
+text = "Qaraqalpaqstan"
+print(text.count("a"))
+
+#7-mashq
+text = "Python PROGRAMMING pYTHON"
+print(text.lower().count("p"))
+
+#8-mashq
+text = "Qaraqalpaqstan"
+print(text.rfind("a"))
+
+#9-mashq
+number = "1020304050"
+print(number.replace("0", "5"))
+
+#10-mashq
+text = "men python tilin jaqsi koremen"
+print(text.replace("python", "JAVA").upper())
+
+#11-mashq
+text = "   Python dasturlash   "
+print(text.strip())
+
+#12-mashq
+text = "   Salom Dunyo   "
+print(text.lstrip())
+
+#13-mashq
+text = "   Salom Dunyo   "
+print(text.rstrip())
+
+#14-mashq
+text = "   qaraqalpaqstan jaslari   "
+print(text.strip().title())
+
+#15-mashq
+full_name = input("Ism va familiyangizni kiriting: ").strip().title()
+print(f"Salom, {full_name}!")
+print("Xush kelibsiz!")
+
+#16-mashq
+name = "Muhammad"
+code = name[:3].upper()
+print(f"Sizning kodingiz: {code}")
+
+#17-mashq
+text = "Qaraqalpaqstan"
+print(f"a harfi: {text.count('a')} marta")
+print(f"o harfi: {text.count('o')} marta")
+
+#18-mashq
+email = "student@gmail.com"
+at_index = email.index("@")
+print(email[:at_index])
+
+#19-mashq
+text = "Python Programming"
+print(text.find("Java"))
+
+#20-mashq
+word = "banana"
+print(word.rfind("z"))
+
+#21-mashq
+text = "   python_programming_language   "
+result = text.strip().replace("_", " ").title()
+print(result)
+
+#22-mashq
+text = "   qaraqalpaqstan-python-tili   "
+cleaned = text.strip()
+replaced = cleaned.replace("-", " ")
+titled = replaced.title()
+count_a = titled.count("a")
+first_space = titled.index(" ")
+print(f"Matn: {titled}")
+print(f"A harfi: {count_a} marta")
+100 print(f"Birinchi bo'sh joy indeksi: {first_space}")
