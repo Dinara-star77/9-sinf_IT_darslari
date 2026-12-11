@@ -1,1 +1,118 @@
+#1-mashq
+text = "Men python organib yotibman"
+replaced = text.replace("python", "English")
+upper_text = replaced.upper()
+print(replaced)
+print(upper_text)
 
+#2-mashq
+name = "Ali"
+age = 18
+city = "Tashkent"
+print(f"Mening ismim", name, ". Men", age, "yoshdaman. Men", city,  "shahrida yashayman.")
+
+#3-mashq
+text = "PYTHON PROGRAMMING"
+print(text.lower())
+print(text.capitalize())
+print(text.title())
+
+#4-mashq
+text = "Python is easy. Python is powerful. I love Python."
+count_python = text.count("Python")
+print(f"Python so'zi", count_python, "marta qatnashgan.")
+
+#5-mashq
+product = "laptop"
+price = 750.567
+quantity = 2
+total = price * quantity
+print(f"Mahsulot:", product.capitalize())
+print(f"Narxi: {price:.2f}")
+print(f"Soni:", quantity, "dona")
+print(f"Jami narx: {total:.2f}")
+
+#6-mashq
+name = input("Ism: ")
+result = name[0] + "*" * (len(name) - 2) + name[-1]
+print("Natija:", result)
+
+#7-mashq
+first_name = "Aziz"
+last_name = "Almuratov"
+age = 28
+email = "aziz@email.com"
+
+#8-mashq
+mevalar = "1. Olma 2. Banan 3. Anor 4. Uzum"
+items = {
+       "1": "Olma",
+       "2": "Banan",
+       "3": "Anor",
+       "4": "Uzum",
+}
+tanlov = input("Qaysi mevani chiqaray? ")
+print(f"Siz tanlagan meva: {items[tanlov]}")
+
+#9-mashq
+mevalar = "1. Olma 4$ 2. Banan 7$ 3. Anor 5$"
+prices = {
+        "1": ("Olma", 4),
+        "2": ("Banan", 7),
+        "3": ("Anor", 5),
+}
+tanlov = input("Qaysi mevani sotib olmoqchisiz? ")
+name, price = prices[tanlov]
+kg = float(input(f"{name} necha kg kerak? "))
+total = price * kg
+print(f"{name} {kg:g} kg = {total:g}$")
+
+#10-mashq
+menu = "1. Burger 25$ 2. Pizza 30$ 3. HOT-DOG 15$"
+items = {
+       "1": ("Burger", 25),
+       "2": ("Pizza", 30),
+       "3": ("HOT-DOG", 15),
+}
+tanlov = input("Nima buyurtma qilasiz? ")
+name, price = items[tanlov]
+count = int(input("Nechta buyurtma? "))
+total = price * count
+print(f"Siz {count} ta {name} buyurtma qildingiz.")
+print(f"Jami: {total}$")
+
+#11-mashq
+kitoblar = {
+          "1": ("PYTHON", 20),
+          "2": ("ENGLISH", 15),
+          "3": ("MATHEMATICS", 18),
+}
+tanlov = input("Qaysi kitobni olasiz? ")
+name, price = kitoblar[tanlov]
+count = int(input("Nechta kerak? "))
+total = price * count
+print(f"Siz {count} ta {name} kitobini sotib oldingiz.")
+print(f"Kitob nomidagi belgilar soni: {len(name)}")
+print(f"Jami narx: {total}$")
+
+#12-mashq
+mahsulotlar = {
+             "1": ("SUT", 2),
+             "2": ("NON", 1),
+             "3": ("TUXUM", 5),
+             "4": ("PISHLOQ", 8),
+}
+choice1 = input("Birinchi mahsulotni tanlang: ")
+name1, price1 = mahsulotlar[choice1]
+kg1 = int(input(f"{name1.capitalize()}dan nechta olasiz? "))
+choice2 = input("Ikkinchi mahsulotni tanlang: ")
+name2, price2 = mahsulotlar[choice2]
+kg2 = int(input(f"{name2.capitalize()}dan nechta olasiz? "))
+sum1 = price1 * kg1
+sum2 = price2 * kg2
+total = sum1 + sum2
+print("=========== CHEK ===========")
+print(f"{name1}: {kg1} ta = {sum1}$")
+print(f"{name2}: {kg2} ta = {sum2}$")
+print(f"Jami to'lov: {total}$")
+print("============================")
