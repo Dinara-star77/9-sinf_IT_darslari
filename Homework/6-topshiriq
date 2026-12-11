@@ -1,1 +1,47 @@
+#1-mashq
+narx = int(input("Narxni kiriting: "))
+umumiy = narx + 500
+print(umumiy)
 
+#2-mashq
+bir_oylik_daromat = int(input("Bir oylik maoshingiz qancha (soʻm)? "))
+bir_oy = 12
+yillik_daromat = bir_oylik_daromat * bir_oy
+print("Sizning yillik daromatingiz: ", yillik_daromat, "soʻm.")
+
+#3-mashq
+shakar_narxi = 12000
+shakar_kg = 2
+umumiy_pul = shakar_narxi * shakar_kg
+print(umumiy_pul)
+
+#4-mashq
+olma_quti = 50
+neshta = int(input("Neshta olma sotib olasiz? "))
+qolgan_olma = olma_quti - neshta
+print("Qutida", qolgan_olma, "ta olam qoldi.")
+
+#5-mashq
+bilet_narxi = 25000
+neshta = int(input("Neshta chipta olasiz? "))
+jami_toʻlov = bilet_narxi * neshta
+print("Jami toʻlov: ", jami_toʻlov, "sum.")                                     
+
+#6-mashq
+tuxum = 25
+neshta = int(input("Oila a'zolaringiz soni neshta? "))
+har_biriga = tuxum // neshta
+ortib_qoldi = tuxum % neshta
+print("Har biriga: ", har_biriga, "tadan; Ortin qoldi: ", ortib_qoldi, "ta.")
+
+#7-mashq
+sinf = int(input("Hozir nechanchi sinfda oʻqiysiz? "))
+tugatadi = 11
+jami_qancha_sinf = tugatadi - sinf
+print("Siz", jami_qancha_sinf, "yildan keyin maktabni bitirasiz!")
+
+#8-mashq
+kitob_sahifalari = 250
+bir_kun = int(input("Bir kunda neshta sahifa oʻqiysiz? "))
+jami = kitob_sahifalari // bir_kun
+print("Siz bu kitobni", jami, "kunda oʻqib tugatasiz.")
