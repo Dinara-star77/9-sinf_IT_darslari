@@ -1,1 +1,33 @@
+#1-mashq
+soʻz = "Qoraqalpogʻiston"
+soʻz1 = soʻz[0]
+soʻz2 = soʻz[3]
+print("0-index", soʻz1)
+print("4-index", soʻz2)
+ 
+#2-mashq
+shahar = "Toshkent"
+shahar1 = shahar[-1]
+shahar2 = shahar[-3]
+print("Oxirgi harf: ", shahar1)
+print("Oxiridan uchinchi harf: ", shahar2)
 
+#3-mashq
+til = "Python"
+til1 = til[0] + til[-1]
+print(til1)
+
+#4-mashq
+words = "Shakar 12000 soʻm."
+commodity = words[0:6]
+price_str = words[7:13]
+price = int(price_str)
+name = input("Ismingiz: ")
+kg = int(input("Necha kg shakar kerak? "))
+payment = kg * price
+length = len(name)
+line = "=" * 38
+print(line)
+print("Xaridor:", name, "(Harflar soni: )", length, ")")
+print("Toʻlov miqdori: ", payment, "soʻm.")
+print(line)
