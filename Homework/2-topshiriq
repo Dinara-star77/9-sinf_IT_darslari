@@ -1,1 +1,27 @@
+#1-mashq
+ism = "Jasur"
+yosh = 14
+print("Isming nima:", ism)
+print("Yoshing nechida:", yosh)
+print("Isming:", ism, "va yoshing:", yosh)
 
+#2-mashq
+tarvuz = 540
+kg = 7
+narxi = 1200
+jami_ogʻirligi = tarvuz * kg
+jami_narxi = tarvuz * narxi
+print("540 tarvuz, jami", jami_ogʻirligi, "kg, narxi", jami_narxi, "sum.")
+
+#3-mashq
+olma = 1365
+bitta_quti = 12
+toʻla_quti = olma // bitta_quti
+qoʻshimcha_olma = olma % bitta_quti
+print(toʻla_quti, "quti toʻldi", qoʻshimcha_olma, "olma qoldi.")
+
+#4-mashq
+buyurtma = input("Nima buyurtma qilasiz?:")
+qancha = input("Neshta olasiz?: ")
+manzil = input("Yetkazib berish manzili?: ")
+print("Buyurtma qabul qilindi:", buyurtma, qancha, manzil)
