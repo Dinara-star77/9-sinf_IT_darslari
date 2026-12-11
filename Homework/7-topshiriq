@@ -1,1 +1,60 @@
+#1-mashq
+first_name = input("Ismingiz: ")
+last_name = input("Familiyangiz: ")
+print("Toʻliq ism: ", first_name, last_name)
 
+#2-mashq
+soʻz = input("Soʻz kiriting: ")
+takrorlash = int(input("Necha marta takrorlaymiz? "))
+print("Natija: ", soʻz * takrorlash)
+
+#3-mashq
+first_name = input("Ismingizni kiriting: ")
+number = len(first_name)
+print("Sizning ismingiz", number, "ta harfdan iborat.")
+
+#4-mashq
+first_name = input("Ismingizni kiriting: ")
+number = len(first_name)
+print("*" * number)
+print("Salom", first_name, "!")
+
+#5-mashq
+ism = input("Ismingiz nima? ")
+kg = int(input("Ruslan, necha kg kartoshka kerak? "))
+summa = 5000 * kg
+print(ism, ",", kg, "kg kartoshka uchun", summa, "soʻm toʻlaysiz.")
+
+#6-mashq
+soʻz = input("Soʻz kiriting: ")
+uzunligi = len(soʻz)
+chiziq = "*" * uzunligi
+print(chiziq)
+print(soʻz)
+print(chiziq)
+
+#7-mashq
+ism = input("Ismingiz: ")
+uzunligi = len(ism)
+takrorlash = input("Necha marta takrorlaymiz? ")
+print("Natija:", ism * takrorlash, "(Harflar soni: )", uzunligi, ")")
+
+#8-mashq
+name = input("Ismingizni kiriting: ")
+age = int(input("Sardor, yoshingiz nechada? "))
+year = int(input("Qaysi yildagi yoshingizni bilmoqchisiz? "))
+total = age + (year - 2026)
+print(name, ",",  year, "-yilda siz", total, "yoshda boʻlasiz.")
+
+#9-mashq
+name = input("Ismingiz: ")
+number = input("Omadli raqamingiz: ")
+total = (name * int(number)) + number
+print("Natija: ", total)
+
+#10-mashq
+foiz = int(input("Telefoningiz quvvati necha foiz? (0-100): "))
+reja_son = foiz // 10
+qoldiq_son = 10 - reja_son
+vizual = "[" + ("#" * reja_son)  + ("." * qoldiq_son) + "]"
+print("Sizning batareyangiz: ", vizual)
