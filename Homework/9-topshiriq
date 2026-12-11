@@ -1,1 +1,80 @@
+#1-mashq
+word = "Dasturlash"
+a = word[0]
+b = word[-1]
+c = word[2]
+d = word[-2]
+e = word[4]
+print("Birinchi harf: ", a)
+print("Oxirgi harf: ", b)
+print("Uchinchi harf: ", c)
+print("Oxiridan ikkinchi harf: ", d)
+print("Beshinchi harf:", e)
 
+#2-mashq
+word = "Maktab 9 sinf oquvchilar"
+a = word[0:6]
+b = word[7]
+c = word[9:13]
+d = word[14:]
+print(a)
+print(b)
+print(c)
+print(d)
+
+#3-mashq
+product = "Samsung Galaxy S25 Ultra"
+a = product[0:7]
+b = product[8:14]
+c = product[-9: -6]
+d = product[-5:]
+e = len(product)
+print("Brend: ", a)
+print("Model: ", b)
+print("Versiya: ", c)
+print("Qoʻshimcha: ", d)
+print("Umumiy belgilar soni: ", e)
+
+#4-mashq
+name = input("Ismingiz: ")
+age = int(input("Yoshingiz: "))
+print("Salom", name)
+#Bu yerda SyntaxError xatolik bor.
+#Bu belgi (,) qolib ketdi.
+next_age = age + 1
+#age oʻzgaruvchidagi sonin int-ga oʻtkazishimiz kerak.
+print("Keyingi yil yoshingiz: ", next_age)
+
+#5-mashq
+vaqt = "14:45:30"
+soat = vaqt[0:2]
+daqiqa = vaqt[3:5]
+soniya = vaqt[-2:]
+print("Soat: ", soat)
+print("Daqiqa: ", daqiqa)
+print("Soniya: ", soniya)
+
+#6-mashq
+num = "67.9 + 100.8"
+num1 = int(num[0:2])
+num2 = int(num[-5:-2])
+print("67 + 100 =", num1 + num2)
+
+#7-mashq
+computers = "Kompyuterler: HP, Acer, Lenovo"
+a = computers[-6:]
+b = computers[-13:-8]
+c = computers[-16:-14]
+print(a, b, c)
+
+#8-mashq
+harflar ="AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz"
+bosh_harflar = harflar[::2]
+kichik_harflar = harflar[1::2]
+print(bosh_harflar)
+print(kichik_harflar)
+
+#9-mashq
+card = "8600123456789012"
+masked_card = "*" * len(card[:-4]) + card[-4:]
+print(masked_card)
