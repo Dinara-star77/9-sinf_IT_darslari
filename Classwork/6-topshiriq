@@ -1,1 +1,10 @@
-
+#1-mashq
+phone = "+998901234567"
+a = phone[0:4]
+b = phone[4:6]
+c = phone[6:]
+d = len(phone)
+print("Davlat kodi: ", a)
+print("Operator kodi: ", b)
+print("Telefon raqami: ", c)
+print("Umumiy uzunlik: ", d)
