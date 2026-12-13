@@ -1,1 +1,7 @@
-
+#1-mashq
+maktab = [['Zal', 'Oshxona', 'Stadion'], [8, 9, 10], ['English', 'IT']]
+print(maktab[-1][0])
+print(maktab[0][1])
+print(maktab[0][-1])
+print(maktab[1][0])
+print(maktab[1][1])
