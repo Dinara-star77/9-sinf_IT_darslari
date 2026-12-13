@@ -1,1 +1,10 @@
+#1-mashq
+dostlarim = ["Uldanay", "Maqpal", "Jazira"]
+print(dostlarim[0])
+print(dostlarim[1])
+print(dostlarim[2])
 
+#2-mashq
+shaharlar = ["Nukus", "Taxtakopir", "Shimbay", "Xojeli"]
+print(shaharlar[1])
+print(shaharlar[3])
