@@ -1,1 +1,7 @@
-
+#1-mashq
+meva = "Banan"
+kg = 2.5
+shop = "narxi: 18000 sum"
+narxi = int(shop[8:-4])
+about = f"{meva} {kg}-kg narxi:{narxi * kg} sum."
+print(about)
