@@ -1,1 +1,23 @@
+#1-mashq
+name = "   Jazira   $  "
+print(name.strip())
 
+#2-mashq
+name = "     Jazira"
+print(name.lstrip())
+
+#3-mashq
+name = "Jazira     "
+print(name.rstrip())
+
+#4-mashq
+word = "Men kuchliman."
+print(word.replace("kuchliman", "aqilliman"))
+
+#5-mashq
+word = "Osmondagi oq qushlar gʻagʻ gʻagʻ dedi."
+print(word.replace("a", "o"))
+
+#6-mashq
+word = "1911-yil 1811-yil"
+print(word.replace("1911", "3933").replace("1811", "3811"))
