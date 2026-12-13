@@ -1,1 +1,5 @@
-
+#1-mashq
+word = "Banan ham olma, 1 kg banan narxi 22000."
+word1 = word[0:5]
+word2 = word[-6:-1]
+print(word1, word2)
