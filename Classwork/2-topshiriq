@@ -1,1 +1,6 @@
-
+#1-mashq
+ism = input("Ismingizni kiriting: ")
+animal = input("Sevimli hayvoningizni kiriting: ")
+number = int(input("U kuniga necha marta tovush chiqaradi?"))
+tovush = "wow"
+print("Natija:", number * tovush)
