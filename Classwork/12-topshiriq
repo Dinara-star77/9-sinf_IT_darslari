@@ -1,1 +1,9 @@
+#1-mashq
+word = "Python"
+for i  in range(7):
+   print(word)
 
+#2-mashq
+animals = ['cat', 'dog', 'wolf', 'rabbit', 'bear']
+for animal in animals:
+   print(animal.upper())
