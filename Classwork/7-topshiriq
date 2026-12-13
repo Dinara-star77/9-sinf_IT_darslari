@@ -1,1 +1,5 @@
-
+#1-mashq
+numbers = "1002003004005"
+a = numbers[::3]
+b = numbers[::-3]
+print(a, b)
