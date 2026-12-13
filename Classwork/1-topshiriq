@@ -1,1 +1,28 @@
+#1-mashq
+age = 15
+name = "Dinara"
+length = 1.62
+print("Mening ismim", name, "yoshim", age, "da,boyim", length, "sm.")
 
+#2-mashq
+age = 15
+name = "Dinara"
+length = 1.62
+print(type(age))
+print(type(name))
+print(type(length))
+
+#3-mashq
+raqam1 = int("34")
+raqam2 = 10
+print(raqam1 + raqam2)
+
+#4-mashq
+price = 15.9
+print(int(price))
+
+#5-mashq
+ism = input("Isming kim?: ")
+yosh = int(input("Yoshing nechida?: "))
+yil = 2026
+print(ism, yil - yosh, "yili tugʻilgan ekan.")
